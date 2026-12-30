@@ -1,54 +1,20 @@
+# Sand In It
 
-<div align="center">
-<h1 align="center">
+A beach shop where you shake the sand out of a shoe as you scroll. It works on phones and computers.
 
-<br>  
-FootFlex App  👟 
-</h1>
-<h3>◦ A Shoe-shopping App UI</h3>
-<h3>◦ Developed with Dart , Flutter and provider </h3> 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
+## Run it
 
-</div>
+Open `index.html` in a browser. There is nothing to install.
 
----
+## Change it
 
-## Description
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-The FootFlex App is a flutter based mobile and desktop application. <br>
-The FootFlex App is an intuitive mobile application designed to manage your footwear collection and shopping experiences effortlessly.
-This app enables users to organize, explore, and purchase a diverse range of shoes, offering an enhanced shopping and management platform for footwear enthusiasts.
+This is a demo. Orders are not sent anywhere.
 
----
-## Screenshots 
+## Source
 
-
-| Image 1 | Image 2 | Image 3| 
-| ------- | ------- |------- |
-| ![1](https://github.com/chinmaywali/FootFlex-app/assets/123446377/b3318ba8-0fcd-4219-8dbb-77228688c41f) | ![2](https://github.com/chinmaywali/FootFlex-app/assets/123446377/cb9bb836-5bc1-4d9a-80d7-5224c561c589) |![3](https://github.com/chinmaywali/FootFlex-app/assets/123446377/de23af18-8760-4ebf-aaf7-b78dbfa03bba) |
-
-| Image 4 | Image 5 | Image 6| 
-| ------- | ------- |------- |
-| ![5](https://github.com/chinmaywali/FootFlex-app/assets/123446377/54ca10c8-a6a0-45c8-8010-8b2f3f8fc3af) | ![6](https://github.com/chinmaywali/FootFlex-app/assets/123446377/6d59bc85-6433-4622-880d-e7750ea4ab09) |![7](https://github.com/chinmaywali/FootFlex-app/assets/123446377/6649150a-164a-4e87-9883-b533cd97a5e4) |
-
-
-| Image 7 |
-| ------- |
-| ![10](https://github.com/chinmaywali/FootFlex-app/assets/123446377/aa7c24c5-14c7-4eee-8942-b586291bc225)|
-
-
-----
-
-## Features
-
-- Explore a wide array of footwear styles and brands.
-- Add desired shoes to your cart for a convenient shopping experience.
-- User-friendly functionalities.
-
----
- 
-<div align="center">
-<h1>Thank You</h1>
-</div>
-
-  
+Based on FootFlex App. The page, styles and scripts were rewritten; the pictures were drawn for this version. The original source is kept in `flutter-app/`.
